@@ -13,3 +13,4 @@
 - Later we found that Vtune might be itself cause performance issues on the machine and thus the results obtained from it were discarded.
 - We tried using 1GBhugepages instead of the standard 4MB Hugepages. This also did not affect results much.
 - Also, we tried to go on the path of considering if there is a memcopy operation involved. We found that there is indeed a packet copy taking place when the packet is sent to the NIC. 
+- Also, we noticed that there were no packet drops even when the sender application was pumping at 10gbps but the sender NIC was not sending at 10Gbps. We never got to understand how is this even possible.
