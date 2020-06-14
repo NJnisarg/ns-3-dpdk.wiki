@@ -1,6 +1,6 @@
 ## Testing the DPDK NetDevice - Efforts and Results
 
-- iperf->iperf (between Generator and SUT) results in a throughput of 5.3Gbps.
+- iperf->iperf (between Generator and SUT) results in a throughput of 6.7 Gbps.
 - Running OnOff application with a 1Gbps application rate on SUT and iperf on Generator saturated the 1Gbps(which was as expected).
 - On increasing the application rate to 10Gbps, the throughput of UDP packets is saturated at 1Gbps.
 - The pcap generated at the sender side of ns-3 showed that the packets are pumped from the sender side at 10Gbps. Initially, we thought that receiver had issues and could not receive packets at 10Gbps.
