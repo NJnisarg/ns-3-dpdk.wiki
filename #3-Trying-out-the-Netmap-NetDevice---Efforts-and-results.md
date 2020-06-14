@@ -10,7 +10,7 @@
 - Based on the stats we felt that ns3 network stack might be a bottleneck.
 
 ### Results(for Netmap):
-- L2 Send:
+- L2 Send: 8.7 Gbps
 - L3 Send:
 - on/off Application:
 
