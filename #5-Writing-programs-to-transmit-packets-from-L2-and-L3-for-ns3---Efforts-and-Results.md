@@ -13,13 +13,17 @@
 - This time it gave us a throughput close to 6-7 Gbps. This might mean that adding a layer(going from L2 to L3) degraded the performance.
 - The netmapNetDevice team had written similar programs with L2 and L3 pumping of packets which we used to compare with our results.
 
-### Final Results
+### Final Results (Packet Size: 1460B application rate: 10Gbps)
 - DpdkNetDevice:
-    - L2:
+    - L2:9.7 Gbps
     - L3:
     - Application(on/off):
 
 - NetmapNetDevice:
-    - L2:
+    - L2:8.7 Gbps
+    - L3:
+    - Application(on/off):
+- FdNetDevice:
+    - L2:6.7 Gbps
     - L3:
     - Application(on/off):
