@@ -5,4 +5,6 @@
 - The results obtained from ns3-dce were not as expected and this caused even more confusion.
 
 ### Results (Rate:10Gbps Packet Size:1460B):
-- OnOff Application:
+- Ns3 stack:100Mbps
+- Linux stack: 315 Mbps
+- iperf->iperf: 800Mbps
