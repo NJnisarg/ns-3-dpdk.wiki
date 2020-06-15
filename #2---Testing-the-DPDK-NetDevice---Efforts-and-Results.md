@@ -11,6 +11,6 @@
 - After this, we tried running profiling tools to measure CPU stats. We used Intel Vtune for this. The stats calculated from this show that effective server utilization was too low. 
 - As the problem is now confirmed on the sending side, we tried increasing BURST_SIZE and FILE_DESCRIPTOR_SIZE. This also did not affect the statistics obtained.
 - Later we found that Vtune might be itself cause performance issues on the machine and thus the results obtained from it were discarded.
-- We tried using 1GBhugepages instead of the standard 4MB Hugepages. This also did not affect results much.
+- We tried using 1GBhugepages instead of the standard 2MB Hugepages. This also did not affect results much.
 - Also, we tried to go on the path of considering if there is a memcopy operation involved. We found that there is indeed a packet copy taking place when the packet is sent to the NIC. 
 - Also, we noticed that there were no packet drops even when the sender application was pumping at 10gbps but the sender NIC was not sending at 10Gbps. We never got to understand how is this even possible. So for example, if the sender is running for 10 seconds at 10Gbps rate, then the receiver would keep on receiving packets for about 100 seconds at 1Gbps.
