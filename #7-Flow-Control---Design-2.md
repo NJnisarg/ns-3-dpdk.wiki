@@ -11,5 +11,7 @@ Learning from the limitations of the first approach. We have implemented Flow Co
 Hence, packets of descriptors from head to tail-1 is under process and should not be altered. Packets can be written from the tail onwards up to the head descriptor.
 
 ### Addition of Flow Control
-
+![Flow Diagram 1](https://github.com/NJnisarg/ns-3-dpdk/blob/master/assets/DpDkFlowChart1.png?raw=true)
+![Flow Diagram 2](https://github.com/NJnisarg/ns-3-dpdk/blob/master/assets/DpdkFlowChart2.png?raw=true)
+![Flow Diagram 3](https://github.com/NJnisarg/ns-3-dpdk/blob/master/assets/DpdkFlowChart3.png?raw=true)
 
