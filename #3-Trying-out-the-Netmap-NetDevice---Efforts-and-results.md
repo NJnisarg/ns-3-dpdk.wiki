@@ -11,7 +11,7 @@
 
 ### Results(for Netmap):
 - L2 Send: 8.7 Gbps
-- L3 Send: 4.5 Gbps
+- L3 Send: 2.5 Gbps
 - on/off Application: ~1 Gbps
 
 ### Resources:
