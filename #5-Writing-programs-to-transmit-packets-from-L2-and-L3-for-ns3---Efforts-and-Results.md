@@ -16,14 +16,10 @@
 ### Final Results (Packet Size: 1460B application rate: 10Gbps)
 - DpdkNetDevice:
     - L2:9.7 Gbps
-    - L3:
-    - Application(on/off):
+    - L3:3.5 Gbps
+    - Application(on/off): ~1Gbps
 
 - NetmapNetDevice:
     - L2:8.7 Gbps
-    - L3:
-    - Application(on/off):
-- FdNetDevice:
-    - L2:6.7 Gbps
-    - L3:
-    - Application(on/off):
+    - L3:2.5 Gbps
+    - Application(on/off): ~1Gbps
